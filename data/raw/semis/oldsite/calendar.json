@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T11:40:17+08:00",
+ "generated_at": "2026-11-29T10:45:28+08:00",
  "events": [
   {
    "date": "2026-10-01",
@@ -198,6 +198,17 @@
    "previous": "$1.61",
    "consensus": "$3.45",
    "priority": "高"
+  },
+  {
+   "date": "2026-12-14",
+   "time_bj": "",
+   "category": "财报",
+   "title": "Oracle Corporation（ORCL）财报",
+   "url": "https://www.nasdaq.com/market-activity/earnings",
+   "note": "美东盘后",
+   "previous": "$1.95",
+   "consensus": "$1.56",
+   "priority": "中"
   }
  ]
 }
