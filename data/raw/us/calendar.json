@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T11:03:56+08:00",
+ "generated_at": "2026-12-01T18:19:20+08:00",
  "events": [
   {
    "date": "2026-10-01",
@@ -504,7 +504,7 @@
    "url": "https://www.nasdaq.com/market-activity/earnings",
    "note": "美东盘前",
    "previous": "$2.36",
-   "consensus": "$2.69",
+   "consensus": "$2.66",
    "priority": "中"
   },
   {
@@ -800,6 +800,39 @@
    "title": "新企业统计",
    "url": "https://www.census.gov/econ/bfs/index.html",
    "note": "美东 10:00 AM December 2026。原名：Business Formation Statistics",
+   "previous": "",
+   "consensus": "",
+   "priority": "低"
+  },
+  {
+   "date": "2027-01-15",
+   "time_bj": "05:30",
+   "category": "宏观",
+   "title": "美联储 H.4.1（资产负债表）",
+   "url": "https://www.federalreserve.gov/releases/h41/",
+   "note": "页面写明每周四、通常美东 16:30；遇联邦假日顺延。这一条按周四生成，没有另核假日表",
+   "previous": "",
+   "consensus": "",
+   "priority": "高"
+  },
+  {
+   "date": "2027-01-15",
+   "time_bj": "21:30",
+   "category": "宏观",
+   "title": "2026年12月零售和餐饮销售",
+   "url": "https://www.census.gov/retail",
+   "note": "美东 8:30 AM December 2026。原名：Advance Monthly Sales for Retail and Food Services",
+   "previous": "",
+   "consensus": "",
+   "priority": "中"
+  },
+  {
+   "date": "2027-01-15",
+   "time_bj": "23:00",
+   "category": "宏观",
+   "title": "制造业与贸易库存和销售",
+   "url": "https://www.census.gov/mtis/",
+   "note": "美东 10:00 AM November 2026。原名：Manufacturing and Trade: Inventories and Sales",
    "previous": "",
    "consensus": "",
    "priority": "低"
