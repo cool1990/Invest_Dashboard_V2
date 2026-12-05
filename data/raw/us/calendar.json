@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T05:16:54+08:00",
+ "generated_at": "2026-12-05T11:15:30+08:00",
  "events": [
   {
    "date": "2026-10-01",
@@ -453,17 +453,6 @@
    "priority": "低"
   },
   {
-   "date": "2026-12-04",
-   "time_bj": "",
-   "category": "宏观",
-   "title": "Employment Situation 发布",
-   "url": "https://fred.stlouisfed.org/release?rid=50",
-   "note": "Employment Situation",
-   "previous": "",
-   "consensus": "",
-   "priority": "中"
-  },
-  {
    "date": "2026-12-08",
    "time_bj": "",
    "category": "财报",
@@ -526,7 +515,7 @@
    "url": "https://www.nasdaq.com/market-activity/earnings",
    "note": "美东盘后",
    "previous": "$4.34",
-   "consensus": "$4.89",
+   "consensus": "$4.88",
    "priority": "中"
   },
   {
@@ -550,6 +539,28 @@
    "previous": "",
    "consensus": "",
    "priority": "高"
+  },
+  {
+   "date": "2026-12-12",
+   "time_bj": "03:00",
+   "category": "大事",
+   "title": "美联储讲话：支付",
+   "url": "https://www.atlanticcouncil.org/event/2026-transatlantic-forum-on-geoeconomics/",
+   "note": "Discussion - Governor Christopher J. Waller At the Atlantic Council's 2026 Transatlantic Forum on GeoEconomics, Miami, Fla. 美东 2:00 p.m.。原名：Payments",
+   "previous": "",
+   "consensus": "",
+   "priority": "低"
+  },
+  {
+   "date": "2026-12-12",
+   "time_bj": "03:15",
+   "category": "大事",
+   "title": "美联储讲话",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "note": "Speech - Governor Lisa D. Cook At A Conversation with Governor Lisa D. Cook hosted by the New York Association for Business Economics (NYABE), New York, N.Y. 美东 2:15 p.m.。原名：Continuous Improvement in Financial Stability Analysis",
+   "previous": "",
+   "consensus": "",
+   "priority": "低"
   },
   {
    "date": "2026-12-14",
