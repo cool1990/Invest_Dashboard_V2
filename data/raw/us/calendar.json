@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T11:15:30+08:00",
+ "generated_at": "2026-12-06T10:55:06+08:00",
  "events": [
   {
    "date": "2026-10-01",
@@ -770,6 +770,17 @@
    "previous": "",
    "consensus": "",
    "priority": "低"
+  },
+  {
+   "date": "2027-01-20",
+   "time_bj": "21:30",
+   "category": "宏观",
+   "title": "2026年12月新屋开工",
+   "url": "https://www.census.gov/construction/nrc",
+   "note": "美东 8:30 AM December 2026。原名：New Residential Construction (Building Permits, Housing Starts, and Housing Completions)",
+   "previous": "",
+   "consensus": "",
+   "priority": "中"
   }
  ]
 }
