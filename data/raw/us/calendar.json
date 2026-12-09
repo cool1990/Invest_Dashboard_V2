@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:22:25+08:00",
+ "generated_at": "2026-12-09T14:18:41+08:00",
  "events": [
   {
    "date": "2026-10-01",
@@ -451,28 +451,6 @@
    "previous": "",
    "consensus": "",
    "priority": "低"
-  },
-  {
-   "date": "2026-12-08",
-   "time_bj": "",
-   "category": "财报",
-   "title": "BHP Group Limited（BHP）财报",
-   "url": "https://www.nasdaq.com/market-activity/earnings",
-   "note": "",
-   "previous": "N/A",
-   "consensus": "",
-   "priority": "中"
-  },
-  {
-   "date": "2026-12-08",
-   "time_bj": "21:30",
-   "category": "宏观",
-   "title": "2026年10月国际贸易（商品和服务）",
-   "url": "https://www.bea.gov/news/schedule",
-   "note": "美东 8:30 AM。原名：U.S. International Trade in Goods and Services, October 2026",
-   "previous": "",
-   "consensus": "",
-   "priority": "中"
   },
   {
    "date": "2026-12-09",
