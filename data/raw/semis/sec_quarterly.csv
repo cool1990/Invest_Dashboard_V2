@@ -1064,6 +1064,7 @@ NVDA,cogs,2025-10-26,15157000000.0,CostOfRevenue
 NVDA,cogs,2026-01-25,17034000000.0,CostOfRevenue
 NVDA,cogs,2026-04-26,20458000000.0,CostOfRevenue
 NVDA,cogs,2026-07-26,24079000000.0,CostOfRevenue
+NVDA,cogs,2026-10-25,29168000000.0,CostOfRevenue
 NVDA,inventory,2015-01-25,483000000.0,InventoryNet
 NVDA,inventory,2015-04-26,438000000.0,InventoryNet
 NVDA,inventory,2015-07-26,441000000.0,InventoryNet
@@ -1111,6 +1112,7 @@ NVDA,inventory,2025-10-26,19784000000.0,InventoryNet
 NVDA,inventory,2026-01-25,21403000000.0,InventoryNet
 NVDA,inventory,2026-04-26,25797000000.0,InventoryNet
 NVDA,inventory,2026-07-26,31575000000.0,InventoryNet
+NVDA,inventory,2026-10-25,39724000000.0,InventoryNet
 NVDA,revenue,2015-01-25,1251000000.0,Revenues
 NVDA,revenue,2015-04-26,1151000000.0,Revenues
 NVDA,revenue,2015-07-26,1153000000.0,Revenues
@@ -1157,6 +1159,7 @@ NVDA,revenue,2025-10-26,57006000000.0,Revenues
 NVDA,revenue,2026-01-25,68127000000.0,Revenues
 NVDA,revenue,2026-04-26,81615000000.0,Revenues
 NVDA,revenue,2026-07-26,96221000000.0,Revenues
+NVDA,revenue,2026-10-25,115844000000.0,Revenues
 ORCL,capex,2015-02-28,368000000.0,PaymentsToAcquirePropertyPlantAndEquipment
 ORCL,capex,2015-05-31,597000000.0,PaymentsToAcquirePropertyPlantAndEquipment
 ORCL,capex,2015-08-31,446000000.0,PaymentsToAcquirePropertyPlantAndEquipment
