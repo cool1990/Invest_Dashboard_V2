@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T14:18:41+08:00",
+ "generated_at": "2026-12-10T18:06:17+08:00",
  "events": [
   {
    "date": "2026-10-01",
@@ -453,28 +453,6 @@
    "priority": "低"
   },
   {
-   "date": "2026-12-09",
-   "time_bj": "",
-   "category": "大事",
-   "title": "FOMC 会议（含经济预测摘要）",
-   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-   "note": "会议日落在北京时间同一天；声明通常在美东下午，具体钟点以当天新闻稿为准",
-   "previous": "",
-   "consensus": "",
-   "priority": "高"
-  },
-  {
-   "date": "2026-12-09",
-   "time_bj": "",
-   "category": "财报",
-   "title": "博通（AVGO）财报",
-   "url": "https://www.nasdaq.com/market-activity/earnings",
-   "note": "美东盘后。原名：Broadcom Inc.",
-   "previous": "$1.61",
-   "consensus": "$3.45",
-   "priority": "高"
-  },
-  {
    "date": "2026-12-10",
    "time_bj": "",
    "category": "宏观",
@@ -561,6 +539,17 @@
    "previous": "",
    "consensus": "",
    "priority": "高"
+  },
+  {
+   "date": "2026-12-15",
+   "time_bj": "",
+   "category": "财报",
+   "title": "BHP Group Limited（BHP）财报",
+   "url": "https://www.nasdaq.com/market-activity/earnings",
+   "note": "",
+   "previous": "N/A",
+   "consensus": "",
+   "priority": "中"
   },
   {
    "date": "2026-12-17",
