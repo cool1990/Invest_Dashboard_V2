@@ -31,11 +31,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  # 上传和发布必须分成两个 job。放在同一步里时，deploy-pages 会在产物刚写完的几百毫秒内去列清单，
+  # 经常得到 0 个 github-pages，发布失败（actions/deploy-pages#451）。失败后再重跑还会再传一份同名产物。
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -49,5 +48,16 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v4
