@@ -166,6 +166,7 @@ AMAT,cogs,2025-10-26,3535000000.0,CostOfGoodsAndServicesSold
 AMAT,cogs,2026-01-25,3577000000.0,CostOfGoodsAndServicesSold
 AMAT,cogs,2026-04-26,3963000000.0,CostOfGoodsAndServicesSold
 AMAT,cogs,2026-07-26,4529000000.0,CostOfGoodsAndServicesSold
+AMAT,cogs,2026-10-25,5158000000.0,CostOfGoodsAndServicesSold
 AMAT,revenue,2019-01-27,3753000000.0,RevenueFromContractWithCustomerExcludingAssessedTax
 AMAT,revenue,2019-04-28,3539000000.0,RevenueFromContractWithCustomerExcludingAssessedTax
 AMAT,revenue,2019-07-28,3562000000.0,RevenueFromContractWithCustomerExcludingAssessedTax
@@ -197,6 +198,7 @@ AMAT,revenue,2025-10-26,6800000000.0,RevenueFromContractWithCustomerExcludingAss
 AMAT,revenue,2026-01-25,7012000000.0,RevenueFromContractWithCustomerExcludingAssessedTax
 AMAT,revenue,2026-04-26,7910000000.0,RevenueFromContractWithCustomerExcludingAssessedTax
 AMAT,revenue,2026-07-26,9115000000.0,RevenueFromContractWithCustomerExcludingAssessedTax
+AMAT,revenue,2026-10-25,10409000000.0,RevenueFromContractWithCustomerExcludingAssessedTax
 AMD,cogs,2017-04-01,800000000.0,CostOfGoodsAndServicesSold
 AMD,cogs,2017-07-01,765000000.0,CostOfGoodsAndServicesSold
 AMD,cogs,2017-09-30,1013000000.0,CostOfGoodsAndServicesSold
