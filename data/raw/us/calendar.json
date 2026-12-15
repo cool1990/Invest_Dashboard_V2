@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:49:38+08:00",
+ "generated_at": "2026-12-15T23:53:01+08:00",
  "events": [
   {
    "date": "2026-10-01",
@@ -453,17 +453,6 @@
    "priority": "低"
   },
   {
-   "date": "2026-12-14",
-   "time_bj": "",
-   "category": "财报",
-   "title": "Oracle Corporation（ORCL）财报",
-   "url": "https://www.nasdaq.com/market-activity/earnings",
-   "note": "美东盘后",
-   "previous": "$1.95",
-   "consensus": "$1.56",
-   "priority": "中"
-  },
-  {
    "date": "2026-12-15",
    "time_bj": "",
    "category": "宏观",
@@ -512,7 +501,7 @@
    "time_bj": "22:00",
    "category": "大事",
    "title": "美联储讲话",
-   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "url": "https://www.youtube.com/watch?v=NHMgQdgGyRM",
    "note": "Speech - Vice Chair for Supervision Michelle W. Bowman At the Yale CEO Summit, New York, N.Y. 美东 9:00 a.m.。原名：Monetary Policy and Supervision and Regulation",
    "previous": "",
    "consensus": "",
@@ -537,7 +526,7 @@
    "url": "https://www.nasdaq.com/market-activity/earnings",
    "note": "美东盘后。原名：Micron Technology, Inc.",
    "previous": "$4.61",
-   "consensus": "$38.01",
+   "consensus": "$38.22",
    "priority": "高"
   },
   {
@@ -792,6 +781,17 @@
    "previous": "",
    "consensus": "",
    "priority": "低"
+  },
+  {
+   "date": "2027-01-29",
+   "time_bj": "05:30",
+   "category": "宏观",
+   "title": "美联储 H.4.1（资产负债表）",
+   "url": "https://www.federalreserve.gov/releases/h41/",
+   "note": "页面写明每周四、通常美东 16:30；遇联邦假日顺延。这一条按周四生成，没有另核假日表",
+   "previous": "",
+   "consensus": "",
+   "priority": "高"
   }
  ]
 }
