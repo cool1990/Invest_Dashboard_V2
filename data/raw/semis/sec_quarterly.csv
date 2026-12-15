@@ -1209,6 +1209,7 @@ ORCL,capex,2025-11-30,12033000000.0,PaymentsToAcquirePropertyPlantAndEquipment
 ORCL,capex,2026-02-28,18635000000.0,PaymentsToAcquirePropertyPlantAndEquipment
 ORCL,capex,2026-05-31,16493000000.0,PaymentsToAcquirePropertyPlantAndEquipment
 ORCL,capex,2026-08-31,28499000000.0,PaymentsToAcquirePropertyPlantAndEquipment
+ORCL,capex,2026-11-30,30825000000.0,PaymentsToAcquirePropertyPlantAndEquipment
 TXN,cogs,2017-06-30,1319000000.0,CostOfGoodsAndServicesSold
 TXN,cogs,2017-09-30,1460000000.0,CostOfGoodsAndServicesSold
 TXN,cogs,2017-12-31,1310000000.0,CostOfGoodsAndServicesSold

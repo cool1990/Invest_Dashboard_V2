@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:49:38+08:00",
+ "generated_at": "2026-12-15T23:53:01+08:00",
  "events": [
   {
    "date": "2026-10-01",
@@ -189,17 +189,6 @@
    "priority": "低"
   },
   {
-   "date": "2026-12-14",
-   "time_bj": "",
-   "category": "财报",
-   "title": "Oracle Corporation（ORCL）财报",
-   "url": "https://www.nasdaq.com/market-activity/earnings",
-   "note": "美东盘后",
-   "previous": "$1.95",
-   "consensus": "$1.56",
-   "priority": "中"
-  },
-  {
    "date": "2026-12-17",
    "time_bj": "",
    "category": "财报",
@@ -207,7 +196,7 @@
    "url": "https://www.nasdaq.com/market-activity/earnings",
    "note": "美东盘后。原名：Micron Technology, Inc.",
    "previous": "$4.61",
-   "consensus": "$38.01",
+   "consensus": "$38.22",
    "priority": "高"
   }
  ]
