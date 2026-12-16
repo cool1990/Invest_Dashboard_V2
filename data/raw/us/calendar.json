@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T23:53:01+08:00",
+ "generated_at": "2026-12-16T17:41:01+08:00",
  "events": [
   {
    "date": "2026-10-01",
@@ -448,50 +448,6 @@
    "title": "英伟达 GTC 华盛顿（11月30日-12月3日）",
    "url": "https://www.nvidia.com/gtc/dc/",
    "note": "官网：11月30日工作坊，12月1-3日会议；黄仁勋主题演讲12月1日美东14:00（北京时间12月2日03:00，在本次范围之外）。原名：NVIDIA GTC Washington, D.C.",
-   "previous": "",
-   "consensus": "",
-   "priority": "低"
-  },
-  {
-   "date": "2026-12-15",
-   "time_bj": "",
-   "category": "宏观",
-   "title": "PPI 发布",
-   "url": "https://fred.stlouisfed.org/release?rid=46",
-   "note": "PPI",
-   "previous": "",
-   "consensus": "",
-   "priority": "高"
-  },
-  {
-   "date": "2026-12-15",
-   "time_bj": "",
-   "category": "财报",
-   "title": "BHP Group Limited（BHP）财报",
-   "url": "https://www.nasdaq.com/market-activity/earnings",
-   "note": "",
-   "previous": "N/A",
-   "consensus": "",
-   "priority": "中"
-  },
-  {
-   "date": "2026-12-15",
-   "time_bj": "20:00",
-   "category": "大事",
-   "title": "美联储讲话：开幕致辞",
-   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-   "note": "Speech - Vice Chair for Supervision Michelle W. Bowman At the Financial Stability Board Modernisation Virtual Outreach (Virtual) 美东 7:00 a.m.。原名：Opening Remarks (via pre-recorded video)",
-   "previous": "",
-   "consensus": "",
-   "priority": "低"
-  },
-  {
-   "date": "2026-12-15",
-   "time_bj": "23:00",
-   "category": "大事",
-   "title": "美联储讲话",
-   "url": "https://www.banking.senate.gov/",
-   "note": "美东 10:00 a.m.。原名：Hearing on Oversight of Prudential Regulators",
    "previous": "",
    "consensus": "",
    "priority": "低"
