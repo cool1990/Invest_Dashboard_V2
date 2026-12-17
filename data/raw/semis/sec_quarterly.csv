@@ -396,6 +396,7 @@ AVGO,cogs,2025-11-02,5766000000.0,CostOfRevenue
 AVGO,cogs,2026-02-01,6154000000.0,CostOfRevenue
 AVGO,cogs,2026-05-03,6772000000.0,CostOfRevenue
 AVGO,cogs,2026-08-02,9135000000.0,CostOfRevenue
+AVGO,cogs,2026-11-01,11457000000.0,CostOfRevenue
 AVGO,inventory,2017-10-29,1447000000.0,InventoryNet
 AVGO,inventory,2018-05-06,1235000000.0,InventoryNet
 AVGO,inventory,2018-08-05,1216000000.0,InventoryNet
@@ -431,6 +432,7 @@ AVGO,inventory,2025-11-02,2270000000.0,InventoryNet
 AVGO,inventory,2026-02-01,2962000000.0,InventoryNet
 AVGO,inventory,2026-05-03,4328000000.0,InventoryNet
 AVGO,inventory,2026-08-02,4523000000.0,InventoryNet
+AVGO,inventory,2026-11-01,5733000000.0,InventoryNet
 AVGO,revenue,2018-02-04,5327000000.0,RevenueFromContractWithCustomerExcludingAssessedTax
 AVGO,revenue,2018-05-06,5014000000.0,RevenueFromContractWithCustomerExcludingAssessedTax
 AVGO,revenue,2018-08-05,5063000000.0,RevenueFromContractWithCustomerExcludingAssessedTax
@@ -466,6 +468,7 @@ AVGO,revenue,2025-11-02,18015000000.0,RevenueFromContractWithCustomerExcludingAs
 AVGO,revenue,2026-02-01,19311000000.0,RevenueFromContractWithCustomerExcludingAssessedTax
 AVGO,revenue,2026-05-03,22187000000.0,RevenueFromContractWithCustomerExcludingAssessedTax
 AVGO,revenue,2026-08-02,29591000000.0,RevenueFromContractWithCustomerExcludingAssessedTax
+AVGO,revenue,2026-11-01,35442000000.0,RevenueFromContractWithCustomerExcludingAssessedTax
 GOOGL,capex,2015-03-31,2927000000.0,PaymentsToAcquirePropertyPlantAndEquipment
 GOOGL,capex,2015-06-30,2515000000.0,PaymentsToAcquirePropertyPlantAndEquipment
 GOOGL,capex,2015-09-30,2383000000.0,PaymentsToAcquirePropertyPlantAndEquipment
