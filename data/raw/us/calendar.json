@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:01:51+08:00",
+ "generated_at": "2026-12-18T09:11:59+08:00",
  "events": [
   {
    "date": "2026-10-01",
@@ -453,39 +453,6 @@
    "priority": "低"
   },
   {
-   "date": "2026-12-17",
-   "time_bj": "",
-   "category": "财报",
-   "title": "埃森哲（ACN）财报",
-   "url": "https://www.nasdaq.com/market-activity/earnings",
-   "note": "美东盘前。原名：Accenture plc",
-   "previous": "$3.94",
-   "consensus": "$3.90",
-   "priority": "中"
-  },
-  {
-   "date": "2026-12-17",
-   "time_bj": "",
-   "category": "财报",
-   "title": "美光（MU）财报",
-   "url": "https://www.nasdaq.com/market-activity/earnings",
-   "note": "美东盘后。原名：Micron Technology, Inc.",
-   "previous": "$4.61",
-   "consensus": "$38.22",
-   "priority": "高"
-  },
-  {
-   "date": "2026-12-18",
-   "time_bj": "05:30",
-   "category": "宏观",
-   "title": "美联储 H.4.1（资产负债表）",
-   "url": "https://www.federalreserve.gov/releases/h41/",
-   "note": "页面写明每周四、通常美东 16:30；遇联邦假日顺延。这一条按周四生成，没有另核假日表",
-   "previous": "",
-   "consensus": "",
-   "priority": "高"
-  },
-  {
    "date": "2026-12-18",
    "time_bj": "21:30",
    "category": "宏观",
@@ -508,15 +475,15 @@
    "priority": "中"
   },
   {
-   "date": "2026-12-22",
-   "time_bj": "",
-   "category": "财报",
-   "title": "BHP Group Limited（BHP）财报",
-   "url": "https://www.nasdaq.com/market-activity/earnings",
-   "note": "",
-   "previous": "N/A",
+   "date": "2026-12-19",
+   "time_bj": "00:00",
+   "category": "大事",
+   "title": "美联储讲话",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "note": "At the Policy Roundtable: A discussion with federal and state financial regulators and industry leaders, Little Rock, Ark. 美东 11:00 a.m.。原名：Supervision and Regulation",
+   "previous": "",
    "consensus": "",
-   "priority": "中"
+   "priority": "低"
   },
   {
    "date": "2026-12-23",
@@ -748,6 +715,17 @@
    "previous": "",
    "consensus": "",
    "priority": "高"
+  },
+  {
+   "date": "2027-02-01",
+   "time_bj": "23:00",
+   "category": "宏观",
+   "title": "2026年12月建筑支出",
+   "url": "https://www.census.gov/construction/c30/c30index.html",
+   "note": "美东 10:00 AM December 2026。原名：Construction Spending (Construction Put in Place)",
+   "previous": "",
+   "consensus": "",
+   "priority": "中"
   }
  ]
 }
