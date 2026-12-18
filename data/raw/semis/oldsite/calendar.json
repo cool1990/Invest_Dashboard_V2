@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:01:51+08:00",
+ "generated_at": "2026-12-18T09:11:59+08:00",
  "events": [
   {
    "date": "2026-10-01",
@@ -187,17 +187,6 @@
    "previous": "",
    "consensus": "",
    "priority": "低"
-  },
-  {
-   "date": "2026-12-17",
-   "time_bj": "",
-   "category": "财报",
-   "title": "美光（MU）财报",
-   "url": "https://www.nasdaq.com/market-activity/earnings",
-   "note": "美东盘后。原名：Micron Technology, Inc.",
-   "previous": "$4.61",
-   "consensus": "$38.22",
-   "priority": "高"
   }
  ]
 }
