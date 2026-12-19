@@ -1,45 +1,48 @@
 {
- "updated_at": "2026-12-18T08:44:22Z",
+ "updated_at": "2026-12-19T08:32:08Z",
  "series": {
   "CPATAX": {
-   "ok": true,
+   "ok": false,
    "first_obs": "1947-01-01",
    "last_obs": "2026-07-01",
-   "fetched_at": "2026-12-18T08:44:10Z",
+   "fetched_at": "2026-12-19T08:31:32Z",
    "last_ok_at": "2026-12-18T08:44:10Z",
    "name": "税后企业利润",
    "unit": "十亿美元（年化）",
-   "freq": "季"
+   "freq": "季",
+   "error": "HTTP 403"
   },
   "NCBEILQ027S": {
    "ok": true,
    "first_obs": "1945-10-01",
    "last_obs": "2026-07-01",
-   "fetched_at": "2026-12-18T08:44:10Z",
-   "last_ok_at": "2026-12-18T08:44:10Z",
+   "fetched_at": "2026-12-19T08:31:32Z",
+   "last_ok_at": "2026-12-19T08:31:32Z",
    "name": "非金融企业股权市值",
    "unit": "百万美元",
    "freq": "季"
   },
   "SP500": {
-   "ok": true,
+   "ok": false,
    "first_obs": "2016-12-19",
    "last_obs": "2026-12-16",
-   "fetched_at": "2026-12-18T08:44:10Z",
+   "fetched_at": "2026-12-19T08:31:32Z",
    "last_ok_at": "2026-12-18T08:44:10Z",
    "name": "标普 500",
    "unit": "指数",
-   "freq": "日"
+   "freq": "日",
+   "error": "HTTP 403"
   },
   "VIXCLS": {
-   "ok": true,
+   "ok": false,
    "first_obs": "1990-01-02",
    "last_obs": "2026-12-16",
-   "fetched_at": "2026-12-18T08:44:10Z",
+   "fetched_at": "2026-12-19T08:31:32Z",
    "last_ok_at": "2026-12-18T08:44:10Z",
    "name": "VIX",
    "unit": "指数",
-   "freq": "日"
+   "freq": "日",
+   "error": "HTTP 403"
   }
  },
  "errors": {

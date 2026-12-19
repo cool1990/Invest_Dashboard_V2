@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:11:59+08:00",
+ "generated_at": "2026-12-19T09:03:40+08:00",
  "events": [
   {
    "date": "2026-10-01",
@@ -453,28 +453,6 @@
    "priority": "低"
   },
   {
-   "date": "2026-12-18",
-   "time_bj": "21:30",
-   "category": "宏观",
-   "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
-   "url": "https://www.bea.gov/news/schedule",
-   "note": "美东 8:30 AM。原名：U.S. International Transactions and Investment Position, 3rd Quarter 2026",
-   "previous": "",
-   "consensus": "",
-   "priority": "中"
-  },
-  {
-   "date": "2026-12-18",
-   "time_bj": "23:00",
-   "category": "宏观",
-   "title": "Experimental Quarterly Consumer Spending by State",
-   "url": "https://www.bea.gov/news/schedule",
-   "note": "美东 10:00 AM。原名：Experimental Quarterly Consumer Spending by State",
-   "previous": "",
-   "consensus": "",
-   "priority": "中"
-  },
-  {
    "date": "2026-12-19",
    "time_bj": "00:00",
    "category": "大事",
@@ -726,6 +704,17 @@
    "previous": "",
    "consensus": "",
    "priority": "中"
+  },
+  {
+   "date": "2027-02-02",
+   "time_bj": "23:00",
+   "category": "宏观",
+   "title": "住房空置与自有住房率",
+   "url": "https://www.census.gov/housing/hvs/",
+   "note": "美东 10:00 AM Fourth Quarter 2026。原名：Housing Vacancies and Homeownership",
+   "previous": "",
+   "consensus": "",
+   "priority": "低"
   }
  ]
 }
