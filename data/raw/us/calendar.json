@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T10:12:11+08:00",
+ "generated_at": "2026-12-25T10:06:46+08:00",
  "events": [
   {
    "date": "2026-10-01",
@@ -451,17 +451,6 @@
    "previous": "",
    "consensus": "",
    "priority": "低"
-  },
-  {
-   "date": "2026-12-25",
-   "time_bj": "05:30",
-   "category": "宏观",
-   "title": "美联储 H.4.1（资产负债表）",
-   "url": "https://www.federalreserve.gov/releases/h41/",
-   "note": "页面写明每周四、通常美东 16:30；遇联邦假日顺延。这一条按周四生成，没有另核假日表",
-   "previous": "",
-   "consensus": "",
-   "priority": "高"
   },
   {
    "date": "2027-01-01",
