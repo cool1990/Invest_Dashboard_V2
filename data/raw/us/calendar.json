@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:06:46+08:00",
+ "generated_at": "2026-12-30T10:26:28+08:00",
  "events": [
   {
    "date": "2026-10-01",
@@ -696,6 +696,39 @@
   },
   {
    "date": "2027-02-05",
+   "time_bj": "05:30",
+   "category": "宏观",
+   "title": "美联储 H.4.1（资产负债表）",
+   "url": "https://www.federalreserve.gov/releases/h41/",
+   "note": "页面写明每周四、通常美东 16:30；遇联邦假日顺延。这一条按周四生成，没有另核假日表",
+   "previous": "",
+   "consensus": "",
+   "priority": "高"
+  },
+  {
+   "date": "2027-02-09",
+   "time_bj": "23:00",
+   "category": "宏观",
+   "title": "2026年12月批发贸易",
+   "url": "https://www.census.gov/wholesale/index.html",
+   "note": "美东 10:00 AM December 2026。原名：Monthly Wholesale Trade: Sales and Inventories",
+   "previous": "",
+   "consensus": "",
+   "priority": "低"
+  },
+  {
+   "date": "2027-02-10",
+   "time_bj": "23:00",
+   "category": "宏观",
+   "title": "新企业统计",
+   "url": "https://www.census.gov/econ/bfs/index.html",
+   "note": "美东 10:00 AM January 2027。原名：Business Formation Statistics",
+   "previous": "",
+   "consensus": "",
+   "priority": "低"
+  },
+  {
+   "date": "2027-02-12",
    "time_bj": "05:30",
    "category": "宏观",
    "title": "美联储 H.4.1（资产负债表）",
