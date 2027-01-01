@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:09:57+08:00",
+ "generated_at": "2027-01-01T10:25:46+08:00",
  "events": [
   {
    "date": "2026-10-01",
@@ -453,15 +453,15 @@
    "priority": "低"
   },
   {
-   "date": "2027-01-01",
-   "time_bj": "05:30",
-   "category": "宏观",
-   "title": "美联储 H.4.1（资产负债表）",
-   "url": "https://www.federalreserve.gov/releases/h41/",
-   "note": "页面写明每周四、通常美东 16:30；遇联邦假日顺延。这一条按周四生成，没有另核假日表",
+   "date": "2027-01-04",
+   "time_bj": "21:00",
+   "category": "大事",
+   "title": "美联储讲话",
+   "url": "https://www.federalreserve.gov/newsevents/2027-january.htm",
+   "note": "At the 2027 Allied Social Science Associations Meeting, hosted by the American Economic Association (AEA), Washington, D.C. 美东 8:00 a.m.。原名：Artificial Intelligence: Implications for Productivity, Growth, and Policy",
    "previous": "",
    "consensus": "",
-   "priority": "高"
+   "priority": "低"
   },
   {
    "date": "2027-01-04",
@@ -473,6 +473,39 @@
    "previous": "",
    "consensus": "",
    "priority": "中"
+  },
+  {
+   "date": "2027-01-05",
+   "time_bj": "03:30",
+   "category": "大事",
+   "title": "美联储讲话",
+   "url": "https://www.federalreserve.gov/newsevents/2027-january.htm",
+   "note": "At the National Association for Business Economics (NABE) Panel: \"The AI-Augmented Economist: How Generative AI Is Transforming the Practice of Economics,\" Washington, D.C. 美东 2:30 p.m.。原名：How Generative AI is Transforming the Practice of Economics",
+   "previous": "",
+   "consensus": "",
+   "priority": "低"
+  },
+  {
+   "date": "2027-01-06",
+   "time_bj": "22:25",
+   "category": "大事",
+   "title": "美联储讲话",
+   "url": "https://www.youtube.com/federalreserve",
+   "note": "Speech - Vice Chair Philip N. Jefferson At the Federal Reserve Day-After Conference on Financial Markets and Institutions, Washington, D.C. 美东 9:25 a.m.。原名：Welcoming Remarks",
+   "previous": "",
+   "consensus": "",
+   "priority": "低"
+  },
+  {
+   "date": "2027-01-07",
+   "time_bj": "06:00",
+   "category": "大事",
+   "title": "美联储讲话",
+   "url": "https://www.federalreserve.gov/newsevents/2027-january.htm",
+   "note": "Discussion - Vice Chair for Supervision Michelle W. Bowman At the California Bankers Association’s 2027 Bank Presidents Seminar (virtual) 美东 5:00 p.m.。原名：To be announced.",
+   "previous": "",
+   "consensus": "",
+   "priority": "低"
   },
   {
    "date": "2027-01-07",
@@ -495,6 +528,17 @@
    "previous": "",
    "consensus": "",
    "priority": "中"
+  },
+  {
+   "date": "2027-01-08",
+   "time_bj": "01:00",
+   "category": "大事",
+   "title": "美联储讲话",
+   "url": "https://www.youtube.com/federalreserve",
+   "note": "Speech - Vice Chair Philip N. Jefferson At the Senior Loan Officer Opinion Survey (SLOOS) 60th Anniversary Conference, Washington, D.C. 美东 12:00 p.m.。原名：How Bank Lending Practices Inform Monetary Policymaking",
+   "previous": "",
+   "consensus": "",
+   "priority": "低"
   },
   {
    "date": "2027-01-08",
